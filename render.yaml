@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://render.com/schema/render.yaml.json
+services:
+  - type: web
+    name: hireflow-web
+    runtime: python
+    plan: free
+    region: singapore
+    autoDeployTrigger: 'off'
+    buildCommand: >-
+      python -m pip install -r backend/requirements.txt &&
+      npm --prefix frontend ci &&
+      VITE_API_URL= npm --prefix frontend run build
+    startCommand: >-
+      export PUBLIC_URL="${PUBLIC_URL:-${RENDER_EXTERNAL_URL:?Render HTTPS URL required}}" &&
+      python -m alembic -c database/alembic.ini upgrade head &&
+      exec python -m uvicorn backend.main:app --host 0.0.0.0 --port "${PORT:?Render port required}" --workers 1
+    healthCheckPath: /ready
+    envVars:
+      - key: HIREFLOW_ENV
+        value: production
+      - key: HIREFLOW_WEB_ROOT
+        value: frontend/dist
+      - key: PYTHON_VERSION
+        value: '3.14.8'
+      - key: NODE_VERSION
+        value: '24.22.1'
+      - key: DATABASE_URL
+        sync: false
+      - key: PGSSLMODE
+        value: verify-full
+      - key: PGSSLROOTCERT
+        value: system
+      - key: SSL_CERT_FILE
+        value: /etc/ssl/certs/ca-certificates.crt
+      - key: PGCHANNELBINDING
+        value: require

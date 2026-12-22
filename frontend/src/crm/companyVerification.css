@@ -1,0 +1,32 @@
+.company-registration-tabs { margin: 18px 0; min-width: 0; }
+.company-verification-tabs { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 10px; margin-bottom: 16px; border-bottom: 1px solid var(--crm-border); }
+.company-verification { display: grid; gap: 16px; min-width: 0; }
+.company-verification > .crm-panel-head { margin-bottom: 0; }
+.company-verification-overall { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; padding: 12px; background: #f7f9ff; border: 1px solid var(--crm-border); border-radius: 9px; }
+.company-verification-overall small { flex-basis: 100%; }
+.company-verification-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.company-verification-card { min-width: 0; border: 1px solid var(--crm-border); border-radius: 10px; padding: 15px; overflow-wrap: anywhere; }
+.company-verification-card .crm-panel-head { margin-bottom: 10px; }
+.company-verification-identifier { font-weight: 600; overflow-wrap: anywhere; }
+.company-verification .company-verification-note { color: var(--crm-muted); margin: 8px 0 12px; }
+.company-verification .company-verification-notes { white-space: pre-wrap; margin-bottom: 12px; }
+.company-verification .company-verification-error { color: #a2273c; overflow-wrap: anywhere; }
+.company-verification-review { border-top: 1px solid var(--crm-border); padding-top: 12px; }
+.company-verification-review label > input, .company-verification-review label > select, .company-verification-review label > textarea { min-width: 0; }
+.crm .company-verification-review .company-verification-attestation { display: flex; gap: 9px; align-items: flex-start; font-weight: 500; }
+.crm .company-verification-attestation input { flex: 0 0 auto; width: 17px; height: 17px; min-height: 0; margin: 3px 0 0; }
+.company-verification-history { border-top: 1px solid var(--crm-border); padding-top: 14px; min-width: 0; }
+.company-verification-events { list-style: none; margin: 12px 0; padding: 0; display: grid; gap: 10px; }
+.company-verification-events li { border: 1px solid var(--crm-border); border-radius: 8px; padding: 12px; min-width: 0; overflow-wrap: anywhere; }
+.company-verification-events small { display: block; margin-top: 3px; }
+.company-verification-events p { margin-top: 6px; white-space: pre-wrap; }
+.company-verification-event-heading { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; flex-wrap: wrap; }
+
+@media (max-width: 1000px) {
+  .company-verification-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .company-verification-card { padding: 12px; }
+  .company-verification-card .crm-actions button { width: 100%; white-space: normal; }
+  .company-verification-event-heading { flex-direction: column; }
+}

@@ -1,0 +1,65 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+/docs/END_TO_END_TEST_REPORT.md
+/manual-test-access.local.md
+.hireflow-local/
+.hireflow-qa/
+uploads/
+candidate-documents/
+postgres-data/
+*.dump
+*.dump.dpapi
+
+# Dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+.venv/
+venv/
+ENV/
+env/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and local files
+*.log
+logs/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3-shm
+*.sqlite3-wal
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.sw?

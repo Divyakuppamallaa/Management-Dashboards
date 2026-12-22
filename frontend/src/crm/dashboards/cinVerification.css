@@ -1,0 +1,17 @@
+.cin-verification .cin-status-neutral { background: #eef1f6; color: #46556c; }
+.cin-verification .cin-status-warning { background: #fff4db; color: #795200; }
+.cin-verification .cin-status-match { background: #e4f4e9; color: #21633b; }
+.cin-verification .cin-status-danger { background: #fce7e8; color: #942c36; }
+.cin-verification .cin-number { font-family: ui-monospace, Consolas, monospace; white-space: nowrap; font-size: 12px; }
+.cin-verification td small { display: block; margin-top: 4px; color: var(--crm-muted); }
+.cin-verification .cin-note { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 350px; }
+.cin-verification .cin-divider { border-top: 1px solid var(--crm-border); margin: 20px 0; }
+.cin-verification .cin-warning { background: #fff5df; color: #765000; border-radius: 8px; padding: 10px 12px; margin: 8px 0; }
+.cin-verification .cin-muted { color: var(--crm-muted); margin-top: 10px; }
+.cin-verification .cin-input-label { grid-column: 1/-1; max-width: 480px; }
+.cin-verification .cin-input-label small { font-weight: 400; color: var(--crm-muted); }
+.cin-verification .cin-check { display: flex; align-items: flex-start; gap: 10px; font-weight: 500; }
+.cin-verification .cin-check input { width: 18px; min-height: 18px; flex-shrink: 0; margin: 2px 0 0; accent-color: #3157bc; }
+.cin-verification .cin-history { margin-top: 12px; }
+.cin-verification .cin-pagination { margin: 12px 0 0; justify-content: flex-end; }
+.cin-verification .cin-pagination > span { margin: 0; }

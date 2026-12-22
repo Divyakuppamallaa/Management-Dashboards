@@ -1,0 +1,21 @@
+.interviewer-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.interviewer-metrics article { display: grid; gap: 8px; margin: 0; }
+.interviewer-metrics strong { font-size: 26px; }
+.interviewer-agenda article {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+.interviewer-agenda article[data-today="true"] { background: #eaf2ff; }
+.interviewer-agenda .crm-status { margin-inline-start: 8px; }
+.interviewer-resume-preview { width: 100%; height: min(65vh, 640px); min-height: 260px; border: 1px solid #e2e8f0; }
