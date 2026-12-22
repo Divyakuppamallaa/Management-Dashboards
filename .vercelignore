@@ -1,0 +1,14 @@
+# Local environments and build artifacts
+.venv/
+venv/
+**/node_modules/
+**/__pycache__/
+.pytest_cache/
+.hireflow-local/
+backend/.env
+# Not needed by the deployed site
+tests/
+docs/
+*.zip
+# Compatibility shim for local starts; on Vercel it would deploy a second copy of the API
+api/ats_backend/

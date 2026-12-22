@@ -1,0 +1,3 @@
+# Vercel installs Python dependencies from the repository root.
+# The backend's own list stays the single source of truth.
+-r backend/requirements.txt
